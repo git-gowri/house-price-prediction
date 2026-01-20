@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+.vscode/
+.idea/
+.DS_Store
+.inspect_model.py
+load_data.py
+model_training.py
+random_forest.py
+california_housing.csv
+inspect_model.py
